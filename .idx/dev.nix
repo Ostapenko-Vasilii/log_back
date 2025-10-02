@@ -19,5 +19,15 @@
       # Runs when a workspace is (re)started
       onStart = { run-server = "./devserver.sh"; };
     };
+    previews = {
+      enable = true;
+      previews = {
+        swagger = {
+          command = [ "./run_swagger.sh" ];
+          manager = "web";
+          
+        };
+      };
+    };
   };
 }
